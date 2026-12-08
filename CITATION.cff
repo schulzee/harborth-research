@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Harborth's Conjecture & Bipartite Crossing Numbers: Research Program Hub"
+message: "If you reference this research program overview or archived preprint collection, please cite this hub or the specific companion repository and Zenodo DOI."
+type: software
+authors:
+  - family-names: Schulze
+    given-names: Thomas
+repository-code: "https://github.com/schulzee/harborth-research"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+keywords:
+  - crossing number
+  - Harborth conjecture
+  - Zarankiewicz conjecture
+  - complete tripartite graphs
+  - flag algebras
+  - SAT verification
+  - Lean 4
+  - structural barriers
