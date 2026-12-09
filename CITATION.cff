@@ -6,7 +6,7 @@ authors:
   - family-names: Schulze
     given-names: Thomas
 repository-code: "https://github.com/schulzee/harborth-research"
-version: "2.1.0"
+version: "2.2.0"
 date-released: "2026-12-09"
 license: MIT
 keywords:

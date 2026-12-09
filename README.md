@@ -2,7 +2,7 @@
 
 **Author:** Thomas Schulze  
 **Hub Repository:** [`schulzee/harborth-research`](https://github.com/schulzee/harborth-research)  
-**Release:** `v2.1.0` (`2026-12-09`)
+**Release:** `v2.2.0` (`2026-12-09`)
 
 This repository is the master front door, scoreboard, dependency map, and compiled preprint archive (`papers/`) for our standalone, machine-checkable research program on **Harborth's conjecture** (1971) for complete tripartite crossing numbers $\mathrm{cr}(K_{l,m,n}) = H(l,m,n)$ and its structural coupling to **Zarankiewicz's conjecture** $\mathrm{cr}(K_{m,n}) = Z(m,n)$.
 
@@ -30,7 +30,7 @@ All decimal lower bounds below are **strictly truncated (rounded down)** from ce
 | **Asymptotic Balanced $K_{n,n,n}$ (Flag Algebras)** | General topological $\liminf \mathrm{cr}(K_{n,n,n})/H(n,n,n)$: **`> 0.9562824061`** (Pure), **`> 0.9588895695`** (Balogh et al. `0.96936`), **`> 0.9661213341`** ($+G_1$ Zarankiewicz); $m=8$ bipartite $\gamma_8^{\mathrm{v2}}(0) > 0.9580923811$; exact stability refutations (Thms. 1.6–1.8) | Pure / Balogh / $+G_1$ Zarankiewicz (labeled explicitly) | `[2-ref]` | [`harborth-knnn-flag`](https://github.com/schulzee/harborth-knnn-flag) (`v3.1.0`, DOI `10.5281/zenodo.24775987`) |
 | **Asymptotic $K_{l,m,n}$ (Zero-Flag / Pure Math)** | Zero-computer pure-math bounds (mod. `[SS26]`): $\liminf \mathrm{iocr}/H \ge 389/500 = \mathbf{0.778000}$ ($> 7/9$) and $\liminf \mathrm{cr}/H \ge 427{,}001/540{,}000 > \mathbf{0.7907425}$. *(Workspace zero-flag follow-ups reach **`> 0.860269`** balanced / **`>= 0.860268`** uniform mod. ordinary Zarankiewicz [`[2-ref]`], and **`> 0.876198`** $\mathrm{cr}$ / **`> 0.863080`** $\mathrm{iocr}$ mod. $\gamma_{\mathrm{iocr}} = 1$ [`[1-ref]`].)* | Stated bipartite Zarankiewicz / `[SS26]` assumptions | `[2-ref]` / `[1-ref]` | [`harborth-knnn-pure`](https://github.com/schulzee/harborth-knnn-pure) (`v2.0.0`, DOI `10.5281/zenodo.24777722`) |
 | **Unbalanced Polynomial Detectors (Conjecture D)** | Universal transitive local detector over every field & all-box classical $\mathrm{cr}(K_{l,m,N}) \ge \dim S(l,m,N)$ to infinity; arbitrary-tournament all $N \ge 5$ at $e_2 \le 2$ (Lean 4.33.1), all $e_2 \le 4$ through $N = 21$, complete $N \le 15$ & $N = 17$, Universal Zero-Bulk $(e_2+3)$ pole coalescing, pure-math arbitrary-quotient 3-module blowups $Q[M_1,\dots,M_{2m}]$ at $e_2 = 3$ ($\forall m \ge 2$), AND **first-ever unconditional all $e_2 \ge 1$ infinite-family resolution** ($e_2 = 1, 2, 3, \dots \to \infty$, arbitrary $(e_2+3)$ tournament $M_0$, unipotent-pencil $Q$ incl. $T_{2^k}$) (25 zero-SAT verifiers) | Pure algebraic core & classical $\mathrm{cr}$ self-contained; $\mathrm{iocr}$ corollaries mod. `[SS26]` Lem. 2.1 | `[1-ref]` + Lean 4.33.1 | [`harborth-conjd`](https://github.com/schulzee/harborth-conjd) (`v6.0.0`, DOI `10.5281/zenodo.24775759`) |
-| **Structural Barriers & Negative-Results Atlas** | **9 audited barrier categories (`[1-ref]`, 9 pure-stdlib verifiers / 41 sections in `15.84s`, zero floats/NumPy/NetworkX):** Categories I–VIII plus **Category IX** (Real-Field $P^2\Delta$ Mirror-Reflection Collapse & exact $\mathbb{Q}$ inertia, raw `(JRC)` falsification, $l=3$ phantom-routing & $K_{1^l,m,n}$ single-grid shortfall polynomials, Geodesic Streltsova–Wagner 3-colored `g`-matrix 4-part barrier + spherical $K_{3,3}$ proof, Defective-Radical Quadratic Embedding Theorem proving `+0` char-2 refinement gain & $\tau_D \equiv 0$, and Felsner-type straight-line antipodal-free $K_{3,3,3}/K_{3,3,4}$ obstructions) | **Unconditional** (pure-Python stdlib + Euler $V-E+F=2$ + built-in LRAT) | `[1-ref]` (all 9 categories) | [`harborth-barrier-atlas`](https://github.com/schulzee/harborth-barrier-atlas) (`v4.0.0`) |
+| **Structural Barriers & Negative-Results Atlas** | **10 audited barrier categories (`[1-ref]`, 10 pure-stdlib verifiers / 45 sections in `17.81s`, zero floats/NumPy/NetworkX):** Categories I–IX plus **Category X** (exact universal `4/9` Tutte–Wu dual-check fractional packing ceiling, algebraic rigidity of universally-isotropic $\widehat{S}$ & Kernel Localization refutation, Harborth 1976 crossing-parity non-invariance & `+0` parity-deletion ILP ceiling, and Three-Hole Compression reverse-inequality blowup `29 > 25` & `28 > 25` + optimal nonzero surplus transfer $\sum E = \sum F > 0$) | **Unconditional** (pure-Python stdlib + Euler $V-E+F=2$ + built-in LRAT) | `[1-ref]` (all 10 categories) | [`harborth-barrier-atlas`](https://github.com/schulzee/harborth-barrier-atlas) (`v5.0.0`) |
 
 ### Immediate Conditional Consequences of OpenAI's (Unrefereed) Zarankiewicz Claim
 
@@ -48,7 +48,7 @@ All **ten** standalone release repositories carry self-contained `paper/`, `veri
 
 | # | Repository | Latest Release | Zenodo DOI | Compiled Paper in `papers/` | Scope |
 |---|---|---|---|---|---|
-| 1 | [`schulzee/harborth-barrier-atlas`](https://github.com/schulzee/harborth-barrier-atlas) | [`v4.0.0`](https://github.com/schulzee/harborth-barrier-atlas/releases/tag/v4.0.0) | — | [`papers/paper_barrier_atlas.pdf`](papers/paper_barrier_atlas.pdf) | **Start here (25 pp.).** Master synthesis + all **9 proved barrier categories** (`9` pure-stdlib verifiers / `41` sections in `15.84s`). |
+| 1 | [`schulzee/harborth-barrier-atlas`](https://github.com/schulzee/harborth-barrier-atlas) | [`v5.0.0`](https://github.com/schulzee/harborth-barrier-atlas/releases/tag/v5.0.0) | — | [`papers/paper_barrier_atlas.pdf`](papers/paper_barrier_atlas.pdf) | **Start here (31 pp.).** Master synthesis + all **10 proved barrier categories** (`10` pure-stdlib verifiers / `45` sections in `17.81s`). |
 | 2 | [`schulzee/harborth-k2mn`](https://github.com/schulzee/harborth-k2mn) | [`v2.0.0`](https://github.com/schulzee/harborth-k2mn/releases/tag/v2.0.0) | [`10.5281/zenodo.24972789`](https://doi.org/10.5281/zenodo.24972789) | [`papers/paper_k2mn.pdf`](papers/paper_k2mn.pdf) | **15 pp. pure math.** Self-contained classical & rectilinear lower-bound proof of $\mathrm{cr}(K_{2,m,n}) = H(2,m,n)$ ($\forall m,n \ge 1$), classical Zarankiewicz $\mathrm{cr}(K_{m,n}) = Z(m,n)$, $K_{1,m,n}$, $K_{1,1,m,n}$, combinatorial rectilinear bridge, and $\mathrm{iocr}$ mod `[SS26]`. |
 | 3 | [`schulzee/harborth-k25n-k34n-k355`](https://github.com/schulzee/harborth-k25n-k34n-k355) | [`v2.0.0`](https://github.com/schulzee/harborth-k25n-k34n-k355/releases/tag/v2.0.0) | — | [`papers/paper_k25n_k34n_k355.pdf`](papers/paper_k25n_k34n_k355.pdf) | **17 pp.** **Both** $S = 7$ Zarankiewicz-to-Harborth bridges ($K_{2,5,n}$ & $K_{3,4,n}$, all $n \ge 1$, zero gap), unconditional $\mathrm{cr}(K_{2,5,1..10})$, $\mathrm{cr}(K_{3,4,1..10})$, $\mathrm{cr}(K_{3,5,5}) = 92$, zero-gap even $K_{4,4,2r}$ (Lean 4), & Level-3 $K_{7,n}/K_{8,n}$ cert. |
 | 4 | [`schulzee/harborth-k26n-k24n-bridges`](https://github.com/schulzee/harborth-k26n-k24n-bridges) | `main` (`v1.0.0` ready) | — | [`papers/paper_k26n_k24n_bridges.pdf`](papers/paper_k26n_k24n_bridges.pdf) | **9 pp.** Complete 4th unconditional Woodall horizon $\mathrm{cr}(K_{2,6,1..10})$, zero-gap even $K_{2,6,2r}$, unconditional exact $\rho_A \le 1$ on all $K_{2,4,2c}$ & universal weighted peeling, Lean 4 3-Axis All-Even Reduction & Antipodal Shellability (Kuratowski only) + Felsner-type obstructions. |
@@ -90,7 +90,7 @@ flowchart TD
         R_UP8["harborth-k25n-k34n-k355 (v2.0.0): K_{2,5,1..10}, K_{3,4,1..10}, K_{3,5,5}=92"]
         R_UP10["harborth-k26n-k24n-bridges (v1.0.0): K_{2,6,1..10}, rho_A<=1 K_{2,4,2c}"]
         R_FLAG_P["harborth-knnn-flag (v3.1.0, Pure & Balogh): > 0.9563 / > 0.9589"]
-        R_ATLAS["harborth-barrier-atlas (v4.0.0): 9 Proved Barrier Categories (41 secs)"]
+        R_ATLAS["harborth-barrier-atlas (v5.0.0): 10 Proved Barrier Categories (45 secs)"]
     end
 
     subgraph Conditional["Explicitly Conditional Branches (Mod. Zarankiewicz / [SS26])"]
@@ -145,7 +145,7 @@ Every file in this hub repository (including all ten archived manuscripts in `pa
 shasum -a 256 -c SHA256SUMS
 ```
 
-To independently verify the theorems, certificates, and proofs of any individual track, follow the standalone verification instructions in the corresponding repository listed in Section 2 (for example, `python3 -B -O -W error run_all_barrier_atlas.py` in `harborth-barrier-atlas` runs all 9 pure-stdlib verifiers / 41 sections in `~16 s` with zero external dependencies).
+To independently verify the theorems, certificates, and proofs of any individual track, follow the standalone verification instructions in the corresponding repository listed in Section 2 (for example, `python3 -B -O -W error run_all_barrier_atlas.py` in `harborth-barrier-atlas` runs all 10 pure-stdlib verifiers / 45 sections in `~18 s` with zero external dependencies).
 
 ---
 
