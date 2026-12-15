@@ -6,8 +6,8 @@ authors:
   - family-names: Schulze
     given-names: Thomas
 repository-code: "https://github.com/schulzee/harborth-research"
-version: "2.3.1"
-date-released: "2026-12-14"
+version: "2.3.2"
+date-released: "2026-12-15"
 license: MIT
 keywords:
   - crossing number
