@@ -2,12 +2,12 @@
 
 **Author:** Thomas Schulze  
 **Hub Repository:** [`schulzee/harborth-research`](https://github.com/schulzee/harborth-research)  
-**Release:** `v2.3.2` (published archive; metadata & frontier summary synced `2026-12-22`)
+**Release:** `v2.3.2` (published archive; metadata & frontier summary synced `2026-12-25`)
 
 This repository is the master front door, scoreboard, dependency map, and compiled preprint archive (`papers/`) for our standalone, machine-checkable research program on **Harborth's conjecture** (1971) for complete tripartite crossing numbers $\mathrm{cr}(K_{l,m,n}) = H(l,m,n)$ and its structural coupling to **Zarankiewicz's conjecture** $\mathrm{cr}(K_{m,n}) = Z(m,n)$.
 
 > **Important Epistemic & AI-Provenance Notice:**
-> **Harborth's conjecture for general $l \ge 8$ remains OPEN.** Across our published `v2.3.2` preprints and subsequent `[2-ref]` AI-audited manuscripts (summarized below; pending standalone packaging and human peer review), exact ordinary and rectilinear $\mathrm{cr}(K_{l,m,n}) = \overline{\mathrm{cr}}(K_{l,m,n}) = H(l,m,n)$ (**NOT** $\mathrm{iocr}$; zero Zarankiewicz input for $l \ge 2$) now covers all $K_{1..7,m,n}$ ($K_{1,m,n}$ conditional on Zarankiewicz, with unconditional $K_{1,\mathrm{odd},\mathrm{even}}$), all $K_{8,8,n}$, all $K_{8,9,n}$, all $K_{8,10,n}$, all $K_{9,9,2h+1}$, and all-size 1-page (convex) drawings. The **unique smallest open complete tripartite graph** is **$K_{9,9,10}$** on $28$ vertices ($|E| = 261, H = 3136$), followed uniquely by **$K_{9,10,10}$** on $29$ vertices ($|E| = 280, H = 3640$). Zarankiewicz's conjecture remains open in published peer-reviewed literature for $\min(m,n) \ge 7$ beyond Woodall's finite horizon.
+> **Harborth's conjecture for general $l \ge 8$ remains OPEN.** Published with complete proofs (computer-free, no Zarankiewicz input, ordinary and rectilinear $\mathrm{cr} = \overline{\mathrm{cr}} = H$, **NOT** $\mathrm{iocr}$): every $K_{l,m,n}$ with a part of size at most four and further cases in [`harborth-k3mn-k4mn`](https://github.com/schulzee/harborth-k3mn-k4mn); every $K_{l,m,n}$ with a part of size **five, six or seven**, $K_{8,8..12,n}$ for all $n$, $K_{9,9..11,n}$ and $K_{10,10,n}$ for odd $n$, and $K_{10,10,10} = 4200$ in [`harborth-k5mn-k6mn-k7mn`](https://github.com/schulzee/harborth-k5mn-k6mn-k7mn) (**new, 2026-12-25**). In order of the number of vertices, the first graph not covered by these two papers is $K_{9,9,12}$. Zarankiewicz's conjecture was proved by OpenAI in 2026 ([`openai/math`](https://github.com/openai/math), with a Lean 4 formalization); we do not use it in these two papers.
 > All theorems, Lean 4 formalizations, exact integer SDP/LP certificates, SAT/LRAT proofs, pure-Python standard-library verification suites, and manuscripts across this program were produced with substantial assistance from automated AI mathematical reasoning systems. Throughout this hub, `[2-ref]` denotes independent blind verification by two distinct AI referee model families, `[1-ref]` denotes audit by one independent AI referee model, and `[unref]` denotes an exploratory or un-audited diagnostic. **`[2-ref]` automated AI review remains strictly distinct from independent human peer review; none of the papers or verification suites in this series have yet undergone human peer review.** Independent human verification is strongly encouraged.
 
 ---
@@ -45,12 +45,11 @@ Independently of our self-contained classical re-derivation in `harborth-k2mn` C
 
 ## Subsequent [2-ref] Program Advances (2026-12-22, Pending Standalone Packaging & Human Peer Review)
 
-Since the eleven standalone releases archived in `papers/`, the following milestones have each passed `[2-ref]` independent blind audit by two distinct AI referee model families (`0 FATAL, 0 MAJOR`). **They remain distinct from independent human peer review and do not yet carry standalone GitHub release tags or Zenodo DOIs.** Throughout, ordinary topological $\mathrm{cr}$ and rectilinear $\overline{\mathrm{cr}}$ (good drawings) are strictly distinguished from arbitrary-drawing $\mathrm{iocr}$, and unconditional / zero-Zarankiewicz theorems are strictly separated from conditional inputs.
+Since the first eleven standalone releases archived in `papers/`, the following milestones have each passed `[2-ref]` independent blind audit by two distinct AI referee model families (`0 FATAL, 0 MAJOR`). **They remain distinct from independent human peer review and do not yet carry standalone GitHub release tags or Zenodo DOIs.** Throughout, ordinary topological $\mathrm{cr}$ and rectilinear $\overline{\mathrm{cr}}$ (good drawings) are strictly distinguished from arbitrary-drawing $\mathrm{iocr}$, and unconditional / zero-Zarankiewicz theorems are strictly separated from conditional inputs.
 
-- **Exact Families Through $K_{9,9,2h+1}$ & All-Size Convex Drawings (Ordinary $\mathrm{cr} = \overline{\mathrm{cr}} = H$ ONLY, NOT $\mathrm{iocr}$; Computer-Free, Zero Zarankiewicz for $l \ge 2$):**
-  - A drafted 25-page sequel manuscript proves arbitrary non-transitive $\mathbb{F}_2$-tournament detectors, **all $K_{5,m,n}$**, **all $K_{6,6,n}$**, and **all-size 1-page (convex) Harborth** for every $K_{l,m,n}$.
-  - Subsequent Condition I exclusions (universal $L = 1$ pole exclusion for all $a,d \ge 2, h \ge 1$; $L = 2$ top-pole exclusions for seven rows and six columns) and formal `(B2)` fixed-point closures settle **all $K_{6,m,n}$**, **all $K_{7,m,n}$**, **all $K_{8,8,n}$**, **all $K_{8,9,n}$**, **all $K_{8,10,n}$**, and **all $K_{9,9,2h+1}$** (covering every $K_{l,m,n}$ with $N \le 27$, $|E| \le 260$, or $H \le 3135$).
-  - **Unique smallest open complete tripartite graph:** **$K_{9,9,10}$** ($N = 28, |E| = 261, H = 3136$), followed uniquely in all three measures by **$K_{9,10,10}$** ($N = 29, |E| = 280, H = 3640$).
+- **Exact Families (Ordinary $\mathrm{cr} = \overline{\mathrm{cr}} = H$ ONLY, NOT $\mathrm{iocr}$; Computer-Free, Zero Zarankiewicz):**
+  - **Now published** in [`harborth-k5mn-k6mn-k7mn`](https://github.com/schulzee/harborth-k5mn-k6mn-k7mn): all $K_{5,m,n}$, $K_{6,m,n}$, $K_{7,m,n}$, $K_{8,8..12,n}$, $K_{9,9..11,2h+1}$, $K_{10,10,2h+1}$ and $K_{10,10,10}$.
+  - Not yet packaged: a 25-page manuscript with arbitrary non-transitive $\mathbb{F}_2$-tournament detectors and **all-size 1-page (convex) Harborth** for every $K_{l,m,n}$.
 - **Computer-Free Zero-Zarankiewicz Asymptotic & Zero-Error Finite Good-Drawing Bounds ($\mathrm{cr}/\overline{\mathrm{cr}}$, NOT $\mathrm{iocr}$):**
   - Asymmetric pure-$C$ $\epsilon$-degeneration yields balanced $\mathrm{cr}(K_{2r_0,2r_0,2r_0}) > 0.92796835\,H - O(r_0^3)$ (exact rational $957{,}822{,}165{,}815{,}291 / 1{,}032{,}171{,}152{,}000{,}000\,H - O(r_0^3)$), unconditional discharge of single-axis hypothesis `(H_c)` ($c = 59/64$), and self-contained even bipartite Zarankiewicz $\mathrm{cr}(K_{2a,2b}) = \overline{\mathrm{cr}}(K_{2a,2b}) = Z(2a,2b)$.
   - Unified pure-$C$ + twin-clone Hermite Gap degeneration gives the **zero-error finite bound** $\mathrm{cr}(K_{2r_0,2r_0,2r_0}) > (44{,}025{,}973 / 48{,}046{,}875)\,H > 0.9163129\,H$ for every $r_0 \ge 2$.
@@ -73,7 +72,7 @@ Since the eleven standalone releases archived in `papers/`, the following milest
 
 ## 2. Complete Repository & Zenodo Archive Directory
 
-All **eleven** standalone release repositories carry self-contained `paper/`, `verifiers/`, `SHA256SUMS`, and reproducible verification runners (zero proprietary software required):
+All **twelve** standalone repositories carry `paper/` and `SHA256SUMS`. The first eleven also carry `verifiers/`; the newest paper is computer-free and has no verifier:
 
 | # | Repository | Latest Release | Zenodo DOI | Compiled Paper in `papers/` | Scope |
 |---|---|---|---|---|---|
@@ -88,8 +87,9 @@ All **eleven** standalone release repositories carry self-contained `paper/`, `v
 | 9 | [`schulzee/harborth-k44n-woodall-horizon`](https://github.com/schulzee/harborth-k44n-woodall-horizon) | [`v1.0.0`](https://github.com/schulzee/harborth-k44n-woodall-horizon/releases/tag/v1.0.0) | [`10.5281/zenodo.24944584`](https://doi.org/10.5281/zenodo.24944584) | [`papers/paper_k44n_woodall_horizon.pdf`](papers/paper_k44n_woodall_horizon.pdf) | Unconditional classical $\mathrm{cr}(K_{4,4,7..10}) = 168, 212, 268, 324$, General Reversed-Pair Peeling, Even-Part Horizon Collapse (Lean 4.33.1), & $D_8 - 6J$ non-copositivity. |
 | 10 | [`schulzee/harborth-conjd`](https://github.com/schulzee/harborth-conjd) | [`v6.0.0`](https://github.com/schulzee/harborth-conjd/releases/tag/v6.0.0) | [`10.5281/zenodo.24775758`](https://doi.org/10.5281/zenodo.24775758) | [`papers/paper_conjd.pdf`](papers/paper_conjd.pdf) | **79 pp.** Unbalanced polynomial detectors (Conjecture D): universal transitive detector & classical $\mathrm{cr}$ closure to infinity, all $e_2 \le 2$ ($N \ge 5$), $e_2 \le 4$ ($N \le 21$), Zero-Bulk $(e_2+3)$ pole coalescing, arbitrary-quotient $e_2=3$ blowups $Q[M_1,\dots,M_{2m}]$, **first-ever all $e_2 \ge 1$ infinite-family resolution**, & 25 zero-SAT verifiers. |
 | 11 | [`schulzee/harborth-knnn-pure`](https://github.com/schulzee/harborth-knnn-pure) | [`v2.0.0`](https://github.com/schulzee/harborth-knnn-pure/releases/tag/v2.0.0) | [`10.5281/zenodo.24777721`](https://doi.org/10.5281/zenodo.24777721) | [`papers/paper_knnn_pure.pdf`](papers/paper_knnn_pure.pdf) | Zero-computer pure-math bounds breaking $7/9$ (`389/500 = 0.7780` $\mathrm{iocr}$, `> 0.7907` $\mathrm{cr}$ mod. `[SS26]`) + local-interleaving Hankel & coupled 3-axis analysis. |
+| 12 | [`schulzee/harborth-k5mn-k6mn-k7mn`](https://github.com/schulzee/harborth-k5mn-k6mn-k7mn) | `main` (`v1.0.0`) | — | [`papers/paper_k567mn.pdf`](papers/paper_k567mn.pdf) | **NEW (38 pp., computer-free).** $\mathrm{cr} = \overline{\mathrm{cr}} = H$ for every $K_{l,m,n}$ with a part of size **5, 6 or 7**, for $K_{8,8..12,n}$ (all $n$), $K_{9,9..11,n}$ and $K_{10,10,n}$ ($n$ odd), and $K_{10,10,10} = 4200$. Builds on row 1. Automated AI review by two model families; human review pending. |
 
-See [`papers/INDEX.md`](papers/INDEX.md) for quick summaries of all eleven archived PDFs.
+See [`papers/INDEX.md`](papers/INDEX.md) for quick summaries of all twelve archived PDFs.
 
 ---
 
@@ -171,7 +171,7 @@ flowchart TD
 
 ## 4. Integrity Verification
 
-Every file in this hub repository (including all eleven archived manuscripts in `papers/`) is covered by [`SHA256SUMS`](SHA256SUMS):
+Every file in this hub repository (including all twelve archived manuscripts in `papers/`) is covered by [`SHA256SUMS`](SHA256SUMS):
 
 ```bash
 shasum -a 256 -c SHA256SUMS
